@@ -3,7 +3,7 @@
     "title": "AI and Innovation Job Scout",
     "focus": "AI and innovation roles in Singapore for business graduates",
     "schedule": "Every day at 6:07 AM, Singapore time",
-    "updated_at": "2026-12-14T06:09:44+08:00",
+    "updated_at": "2026-12-15T06:09:47+08:00",
     "card": {
       "job": "Find new AI and innovation job posts in Singapore each morning and list them here",
       "trigger": "Schedule: every day at 6:07 AM, Singapore time",
@@ -13,6 +13,426 @@
     }
   },
   "jobs": [
+    {
+      "id": "mcf-b04f9d4773c9d9edb5db1722ae758099",
+      "title": "Artificial Intelligence / Computer Vision Engineer",
+      "company": "POROLIS TECHNOLOGIES PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/artificial-intelligence-computer-vision-engineer-porolis-technologies-b04f9d4773c9d9edb5db1722ae758099",
+      "posted": "2026-12-14",
+      "salary": "S$3,000 to S$5,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Artificial Intelligence\" and \"Computer Vision\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-6dec20b41932af3271e2918251dd6e9b",
+      "title": "Research Fellow (Robotics and AI)",
+      "company": "NATIONAL UNIVERSITY OF SINGAPORE",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/engineering/research-fellow-national-university-singapore-6dec20b41932af3271e2918251dd6e9b",
+      "posted": "2026-12-14",
+      "salary": "S$5,750 to S$7,500 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-cc73bacb8c6f1354724b253e5d971b48",
+      "title": "AI Engineer/Scientist (Financial Services) Senior Associate, Technology Consulting",
+      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/consulting/ai-engineerscientist-senior-associate-technology-consulting-ernst-young-advisory-cc73bacb8c6f1354724b253e5d971b48",
+      "posted": "2026-12-14",
+      "salary": "S$5,500 to S$9,100 a month",
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-0455e933c66379b703c76ab02985ed63",
+      "title": "Full Stack Developer (AI-Assisted Engineering & GenAI Integration)",
+      "company": "ALPHAEUS PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/full-stack-developer-alphaeus-0455e933c66379b703c76ab02985ed63",
+      "posted": "2026-12-14",
+      "salary": "S$4,500 to S$5,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\" and \"GenAI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-123f11cda5cceb9cc45ee8de1094f711",
+      "title": "AI Engineer/Scientist (Financial Services) Manager, Technology Consulting",
+      "company": "ERNST & YOUNG ADVISORY PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-engineerscientist-manager-technology-consulting-ernst-young-advisory-123f11cda5cceb9cc45ee8de1094f711",
+      "posted": "2026-12-14",
+      "salary": "S$7,800 to S$13,000 a month",
+      "track": "AI",
+      "level": "Mid",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-27dd831d94c59fbc5c48cf8ac40f712c",
+      "title": "Data Analyst (AI & Analytics)",
+      "company": "MANPOWER STAFFING SERVICES (SINGAPORE) PTE LTD",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-analyst-manpower-staffing-services-27dd831d94c59fbc5c48cf8ac40f712c",
+      "posted": "2026-12-14",
+      "salary": "S$4,500 to S$6,200 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-3f6c2b8f774072482b3d24fe1b69c672",
+      "title": "Technical Product Manager - Enterprise Collaboration and AI",
+      "company": "GARENA ONLINE PRIVATE LIMITED",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/engineering/technical-product-manager-enterprise-collaboration-ai-garena-online-3f6c2b8f774072482b3d24fe1b69c672",
+      "posted": "2026-12-14",
+      "salary": "S$4,500 to S$6,500 a month",
+      "track": "AI",
+      "level": "Mid",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-948f1439572f257be10ec4971016fbeb",
+      "title": "AI Product Manager (Junior)",
+      "company": "OPTIMUM SOLUTIONS (SINGAPORE) PTE LTD",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-product-manager-optimum-solutions-948f1439572f257be10ec4971016fbeb",
+      "posted": "2026-12-14",
+      "salary": "S$4,000 to S$4,500 a month",
+      "track": "AI",
+      "level": "Mid",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-b82d76afbc971427ea3dceb4d9db71cd",
+      "title": "Machine Learning Engineer (AI Search ) - TikTok Search",
+      "company": "TIKTOK PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-engineer-tiktok-search-tiktok-b82d76afbc971427ea3dceb4d9db71cd",
+      "posted": "2026-12-14",
+      "salary": "S$8,000 to S$16,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\" and \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-dc1cd7f6a181b3013a68c9e511619e87",
+      "title": "Machine Learning Engineer (AI Search ) - TikTok Search",
+      "company": "TIKTOK PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-engineer-tiktok-search-tiktok-dc1cd7f6a181b3013a68c9e511619e87",
+      "posted": "2026-12-14",
+      "salary": "S$11,250 to S$22,500 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\" and \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-523c7ea464f57a1345b072cdd552e471",
+      "title": "Machine Learning Engineer (Local Services), TikTok Search",
+      "company": "TIKTOK PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-engineer-tiktok-search-tiktok-523c7ea464f57a1345b072cdd552e471",
+      "posted": "2026-12-14",
+      "salary": "S$6,500 to S$13,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-346d75f291cfd9003e6ee682df91cdd3",
+      "title": "Machine Learning Engineer - Local Services Search",
+      "company": "TIKTOK PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-engineer-local-services-search-tiktok-346d75f291cfd9003e6ee682df91cdd3",
+      "posted": "2026-12-14",
+      "salary": "S$11,250 to S$22,500 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-eb05404a42299aa5d434920cad8a73c5",
+      "title": "Machine Learning Engineer (AI Search), TikTok Search",
+      "company": "TIKTOK PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-engineer-tiktok-search-tiktok-eb05404a42299aa5d434920cad8a73c5",
+      "posted": "2026-12-14",
+      "salary": "S$8,000 to S$16,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\" and \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-18304f49dcfe6dd2fb2d3604e4b3b499",
+      "title": "Machine Learning Engineer (AI Search), TikTok Search",
+      "company": "TIKTOK PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-engineer-tiktok-search-tiktok-18304f49dcfe6dd2fb2d3604e4b3b499",
+      "posted": "2026-12-14",
+      "salary": "S$6,500 to S$13,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"Machine Learning\" and \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-faae00b4277896f7ac9a1bf719717e8e",
+      "title": "AI Engineer Graduate (LLM/Multimodal - TikTok Search, Singapore) - 2027 Start (PhD)",
+      "company": "BYTEDANCE PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-engineer-graduate-2027-start-bytedance-faae00b4277896f7ac9a1bf719717e8e",
+      "posted": "2026-12-14",
+      "salary": "S$11,250 to S$22,500 a month",
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\" and \"LLM\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-88092d089ff4273b6c1d9dcd48186334",
+      "title": "AI Engineer Graduate (LLM/Multimodal - TikTok Search) - 2027 Start (PhD)",
+      "company": "TIKTOK PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-engineer-graduate-2027-start-tiktok-88092d089ff4273b6c1d9dcd48186334",
+      "posted": "2026-12-14",
+      "salary": "S$11,250 to S$22,500 a month",
+      "track": "AI",
+      "level": "Entry",
+      "why": "title has \"AI\" and \"LLM\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-ee6465b1b007abe090adb29e96ffe640",
+      "title": "Senior Manager / Assistant Director, Strategy & Planning (AI Strategy, Governance & Adoption), RTO",
+      "company": "A*STAR RESEARCH ENTITIES",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/sciences/senior-manager-assistant-director-strategy-planning-rto-astar-research-entities-ee6465b1b007abe090adb29e96ffe640",
+      "posted": "2026-12-14",
+      "salary": "S$4,600 to S$7,100 a month",
+      "track": "AI",
+      "level": "Senior",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-d697003c99c1a7390168a4f0eaf6b541",
+      "title": "AI Engagement & Technical Delivery Manager",
+      "company": "CAPGEMINI SINGAPORE  PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-engagement-technical-delivery-manager-capgemini-singapore-d697003c99c1a7390168a4f0eaf6b541",
+      "posted": "2026-12-14",
+      "salary": "S$15,000 to S$25,000 a month",
+      "track": "AI",
+      "level": "Mid",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-dc2f26c07ee8de7a8e9336ad41c9e528",
+      "title": "System Support Engineer (AI & IT)",
+      "company": "SEARCH AVENUE PRIVATE LIMITED",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/engineering/system-support-engineer-search-avenue-dc2f26c07ee8de7a8e9336ad41c9e528",
+      "posted": "2026-12-14",
+      "salary": "S$4,000 to S$5,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-29f40d61b9e56557a211593f4be1c504",
+      "title": "Operations Support Engineer (Applied AI & Data Analytics)",
+      "company": "ALPHAEUS PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/operations-support-engineer-alphaeus-29f40d61b9e56557a211593f4be1c504",
+      "posted": "2026-12-14",
+      "salary": "S$4,800 to S$6,200 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-3a0489ee30eddaf1fa44e1c89fc65a99",
+      "title": "Senior AI Product Manager",
+      "company": "SURBANA JURONG SERVICES PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/consulting/senior-ai-product-manager-surbana-jurong-services-3a0489ee30eddaf1fa44e1c89fc65a99",
+      "posted": "2026-12-14",
+      "salary": "S$7,000 to S$10,000 a month",
+      "track": "AI",
+      "level": "Senior",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-d02468a718b89c946a29710258fba256",
+      "title": "AI Product Manager",
+      "company": "SURBANA JURONG SERVICES PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/consulting/ai-product-manager-surbana-jurong-services-d02468a718b89c946a29710258fba256",
+      "posted": "2026-12-14",
+      "salary": "S$5,000 to S$7,500 a month",
+      "track": "AI",
+      "level": "Mid",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-f74696cc475d6eb8d2d2606a08541bd1",
+      "title": "Adjunct Trainer (WSQ- AI Automation)",
+      "company": "ADDISON INSTITUTE PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/education-training/adjunct-trainer-addison-institute-f74696cc475d6eb8d2d2606a08541bd1",
+      "posted": "2026-12-14",
+      "salary": "S$800 to S$8,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-13f63e31d1a54344219da3067dca5e10",
+      "title": "Product Owner, AI & Workflow Automation (APAC)",
+      "company": "BMW ASIA PTE LTD",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/product-owner-ai-workflow-automation-bmw-asia-13f63e31d1a54344219da3067dca5e10",
+      "posted": "2026-12-14",
+      "salary": "S$8,000 to S$10,000 a month",
+      "track": "AI",
+      "level": "Not stated",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-8ce244f7f7372bef4b3e77c9f52c4853",
+      "title": "Marketing Manager, Tiger® Global Innovation",
+      "company": "HEINEKEN ASIA PACIFIC PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/marketing/marketing-manager-tiger%C2%AE-global-innovation-heineken-asia-pacific-8ce244f7f7372bef4b3e77c9f52c4853",
+      "posted": "2026-12-14",
+      "salary": "S$17,790 to S$30,500 a month",
+      "track": "Innovation",
+      "level": "Mid",
+      "why": "title has \"Innovation\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-ff718dc2b3259d5e9971128c38df638c",
+      "title": "Senior Learning Strategist / Learning Strategist (Centre for Innovation in Learning) [NIE]",
+      "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/design/senior-learning-strategist-learning-strategist-nie-nanyang-technological-university-ff718dc2b3259d5e9971128c38df638c",
+      "posted": "2026-12-14",
+      "salary": "S$4,200 to S$5,000 a month",
+      "track": "Innovation",
+      "level": "Senior",
+      "why": "title has \"Innovation\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-f7a6cadc0ed61a008f033d013526f76e",
+      "title": "[0580] Digital Transformation Lead - IT Strategy [AI / Data Strategy / IT Governance] - Woodlands / 5 days / $6.6k",
+      "company": "THE SUPREME HR ADVISORY PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/0580-digital-transformation-lead-strategy-ai-data-strategy-governance-woodlands-5-days-66k-supreme-hr-advisory-f7a6cadc0ed61a008f033d013526f76e",
+      "posted": "2026-12-14",
+      "salary": "S$5,600 to S$6,600 a month",
+      "track": "AI and innovation",
+      "level": "Senior",
+      "why": "title has \"AI\" and \"Digital Transformation\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
+    {
+      "id": "mcf-bdc694a498c7888cfa12d7973a341ea9",
+      "title": "Director, People Technology, AI Ecosystem, & Governance",
+      "company": "MICRON SEMICONDUCTOR ASIA OPERATIONS PTE. LTD.",
+      "location": "Singapore",
+      "source": "MyCareersFuture",
+      "url": "https://www.mycareersfuture.gov.sg/job/human-resources/director-people-technology-ai-ecosystem-governance-micron-semiconductor-asia-operations-bdc694a498c7888cfa12d7973a341ea9",
+      "posted": "2026-12-14",
+      "salary": "S$14,000 to S$21,000 a month",
+      "track": "AI",
+      "level": "Senior",
+      "why": "title has \"AI\"",
+      "first_seen": "2026-12-15T06:09:47+08:00",
+      "last_seen": "2026-12-15T06:09:47+08:00"
+    },
     {
       "id": "mcf-d03a9ee1361d3e563a1c5a251c988061",
       "title": "Principal Application Security Architect (Cybersecurity & AI Security)",
@@ -26,7 +446,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-13T06:09:41+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-7db709dc0f7d102d9816f6f2033b6711",
@@ -56,7 +476,7 @@
       "level": "Mid",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-b0938b807afc60bd80816322ec090ace",
@@ -71,7 +491,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-de9dfb90380f4575d6bc134c8c4eabba",
@@ -236,7 +656,7 @@
       "level": "Senior",
       "why": "title has \"Computer Vision\" and \"ML\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-cf96ba0c9b626554ea40afeba64686de",
@@ -266,7 +686,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-120bf6bd2e26ddf32f5d0cd1bcf07dc9",
@@ -281,7 +701,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-7d7c8cd6ccb746a090a3398f19268e13",
@@ -296,7 +716,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-ae50c1a0c5c026147b504ca79b0f71fd",
@@ -311,7 +731,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-447dda3efa4652cbc898e20e0fb66d57",
@@ -326,7 +746,7 @@
       "level": "Entry",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-19ac96290cce089001107b485447edd4",
@@ -386,7 +806,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-12T06:09:48+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-76174064968f9808d55deaa39aa56329",
@@ -401,7 +821,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-12-11T06:09:52+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-9c114b89caed56f7855439ca0ac5b9fb",
@@ -3071,7 +3491,7 @@
       "level": "Entry",
       "why": "title has \"Generative\" and \"AI\"",
       "first_seen": "2026-12-03T06:09:05+08:00",
-      "last_seen": "2026-12-04T06:09:18+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-eeb72e03999b2abd546fb919cc634a15",
@@ -9581,7 +10001,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-14T06:09:26+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-0b8f2b796c37bcafae13a13fe8945441",
@@ -10751,7 +11171,7 @@
       "level": "Not stated",
       "why": "title has \"Deep Learning\"",
       "first_seen": "2026-11-11T06:14:57+08:00",
-      "last_seen": "2026-11-11T06:14:57+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-c4b594a53ccdbe22157f784d3c892178",
@@ -12131,7 +12551,7 @@
       "level": "Not stated",
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-11-06T06:09:08+08:00",
-      "last_seen": "2026-11-06T06:09:08+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-910f0fa30cc21318c1524203835487a9",
@@ -12911,7 +13331,7 @@
       "level": "Not stated",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:08:50+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "gh-anthropic-5424312008",
@@ -12926,7 +13346,7 @@
       "level": "Senior",
       "why": "title has \"AI\"",
       "first_seen": "2026-11-05T06:08:50+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-b5578b8214c352673cb0e4e7c815eb9f",
@@ -14519,81 +14939,6 @@
       "last_seen": "2026-11-01T06:08:43+08:00"
     },
     {
-      "id": "mcf-1a263711512128a8acbe44682209f57d",
-      "title": "Artificial Intelligence Scientist",
-      "company": "INTELLIPRO SINGAPORE PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/artificial-intelligence-scientist-intellipro-singapore-1a263711512128a8acbe44682209f57d",
-      "posted": "2026-10-29",
-      "salary": "S$14,000 to S$18,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Artificial Intelligence\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-5e177a262ad71f47b5741f17eff9eb4c",
-      "title": "Assistant Professor (Tenure Track) in Media Policy and AI Governance",
-      "company": "NANYANG TECHNOLOGICAL UNIVERSITY",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/education-training/assistant-professor-media-policy-ai-governance-nanyang-technological-university-5e177a262ad71f47b5741f17eff9eb4c",
-      "posted": "2026-10-29",
-      "salary": "S$8,000 to S$12,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-8ae1fb78e90b016f2f63ccd49363ee85",
-      "title": "Head of AI Centre of Excellence Singapore",
-      "company": "DNV SINGAPORE PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/professional-services/head-ai-centre-excellence-singapore-dnv-singapore-8ae1fb78e90b016f2f63ccd49363ee85",
-      "posted": "2026-10-29",
-      "salary": "S$12,000 to S$20,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-8f2b3e8a19980f2d18bf7b7dc5b70abb",
-      "title": "AI Evals/Benchmarking Engineer - A26419",
-      "company": "ACTIVATE INTERACTIVE PTE LTD",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/ai-evalsbenchmarking-engineer-a26419-activate-interactive-8f2b3e8a19980f2d18bf7b7dc5b70abb",
-      "posted": "2026-10-29",
-      "salary": "S$7,000 to S$14,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-31T06:09:41+08:00"
-    },
-    {
-      "id": "mcf-90180c0ac9e29f08a388075af12cab1f",
-      "title": "Machine Learning Engineer",
-      "company": "EVOLUTION RECRUITMENT SOLUTIONS PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-engineer-evolution-recruitment-solutions-90180c0ac9e29f08a388075af12cab1f",
-      "posted": "2026-10-29",
-      "salary": "S$3,000 to S$4,500 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Machine Learning\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
       "id": "mcf-da5bd4f57fb2b91378f04d88add846ff",
       "title": "AI Scientist",
       "company": "CONSULGURU PTE. LTD.",
@@ -14609,36 +14954,6 @@
       "last_seen": "2026-11-02T06:08:44+08:00"
     },
     {
-      "id": "mcf-7c4f586d1d3ac3702d2779e27e3baf53",
-      "title": "Senior Project Manager (GenAI) - Agency contract",
-      "company": "PERSOL SINGAPORE PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/senior-project-manager-agency-contract-persol-singapore-7c4f586d1d3ac3702d2779e27e3baf53",
-      "posted": "2026-10-29",
-      "salary": "S$7,000 to S$10,500 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"GenAI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-af1477efbd938cae1fb82a195f49484a",
-      "title": "GenAI Quality Engineer (Agency contract)",
-      "company": "PERSOL SINGAPORE PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/genai-quality-engineer-persol-singapore-af1477efbd938cae1fb82a195f49484a",
-      "posted": "2026-10-29",
-      "salary": "S$6,500 to S$9,750 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"GenAI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
       "id": "mcf-66bb59eedf1b85735a4b5d9700c3962c",
       "title": "Assoc. Scientist, Post-Doc Fellow,  AI/ML for Tissue Analytics, Quantitative Biosciences",
       "company": "MSD INTERNATIONAL GMBH (SINGAPORE BRANCH)",
@@ -14652,36 +14967,6 @@
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-10-30T06:10:04+08:00",
       "last_seen": "2026-11-02T06:08:44+08:00"
-    },
-    {
-      "id": "mcf-a610cfedc7a0c2f388d87511ebccb370",
-      "title": "Computer Vision / ML Engineer",
-      "company": "EXASOFT PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/computer-vision-ml-engineer-exasoft-a610cfedc7a0c2f388d87511ebccb370",
-      "posted": "2026-10-29",
-      "salary": "S$7,800 to S$8,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Computer Vision\" and \"ML\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-a10c3ba8b8910ab6a7569aacf6be0b92",
-      "title": "Research Fellow (AI for atmospheric transport)",
-      "company": "NATIONAL UNIVERSITY OF SINGAPORE",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/engineering/research-fellow-national-university-singapore-a10c3ba8b8910ab6a7569aacf6be0b92",
-      "posted": "2026-10-29",
-      "salary": "S$5,800 to S$6,500 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
     },
     {
       "id": "mcf-3d0d2d238bb302e8167d7d7be70ea2e1",
@@ -14712,111 +14997,6 @@
       "why": "title has \"AI\"",
       "first_seen": "2026-10-30T06:10:04+08:00",
       "last_seen": "2026-11-02T06:08:44+08:00"
-    },
-    {
-      "id": "mcf-5d4692e7dd52661097ac52f15882113e",
-      "title": "Lead AI Engineer – AI & Data (Banking Industry)",
-      "company": "ABEAM CONSULTING (SINGAPORE) PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/lead-ai-engineer-%E2%80%93-ai-data-abeam-consulting-5d4692e7dd52661097ac52f15882113e",
-      "posted": "2026-10-29",
-      "salary": "S$11,000 to S$16,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-c6d5472db82e792464cf7fb7f35464e0",
-      "title": "Sales Executive (Cloud & AI)",
-      "company": "COMBO TECHNOLOGY PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/sales-executive-combo-technology-c6d5472db82e792464cf7fb7f35464e0",
-      "posted": "2026-10-29",
-      "salary": "S$2,900 to S$4,300 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-01d9836fea285367ce1ad83067d748e9",
-      "title": "Data Scientist (Machine Learning)",
-      "company": "FLINTEX CONSULTING PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-scientist-flintex-consulting-01d9836fea285367ce1ad83067d748e9",
-      "posted": "2026-10-29",
-      "salary": "S$6,000 to S$8,500 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Data Scientist\" and \"Machine Learning\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-3821f69b0563c68c52cd2311bb225a68",
-      "title": "AI/ Machine Learning Engineer (Junior/ Senior | Permanent)",
-      "company": "TALENTSIS PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/engineering/ai-machine-learning-engineer-talentsis-3821f69b0563c68c52cd2311bb225a68",
-      "posted": "2026-10-29",
-      "salary": "S$5,200 to S$6,700 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"AI\" and \"Machine Learning\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-ae70a4b7b9cbe23715b6023d0c03ffb4",
-      "title": "Machine Learning Research Engineer",
-      "company": "EVOLUTION RECRUITMENT SOLUTIONS PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/machine-learning-research-engineer-evolution-recruitment-solutions-ae70a4b7b9cbe23715b6023d0c03ffb4",
-      "posted": "2026-10-29",
-      "salary": "S$6,000 to S$8,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Machine Learning\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-05c0c88ce33792f6c7ca22701a3e3c9e",
-      "title": "Engineer II, Machine Learning",
-      "company": "SEAGATE SINGAPORE INTERNATIONAL HEADQUARTERS PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/engineer-ii-machine-learning-seagate-singapore-international-headquarters-05c0c88ce33792f6c7ca22701a3e3c9e",
-      "posted": "2026-10-29",
-      "salary": "S$5,000 to S$8,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Machine Learning\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-12c8032cba626be7ddafc76ad394526a",
-      "title": "Data Scientist",
-      "company": "MOBILEWALLA PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/engineering/data-scientist-mobilewalla-12c8032cba626be7ddafc76ad394526a",
-      "posted": "2026-10-29",
-      "salary": "S$8,000 to S$10,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"Data Scientist\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
     },
     {
       "id": "mcf-1f9243e691115e6b4dcb7b1b2e085b30",
@@ -14862,51 +15042,6 @@
       "why": "title has \"Data Scientist\"",
       "first_seen": "2026-10-30T06:10:04+08:00",
       "last_seen": "2026-12-04T06:09:18+08:00"
-    },
-    {
-      "id": "mcf-6f68819d4b4183fb90bdeafe35c9a63e",
-      "title": "Principal Data Scientist (Aerospace)",
-      "company": "RN CARE PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/engineering/principal-data-scientist-rn-care-6f68819d4b4183fb90bdeafe35c9a63e",
-      "posted": "2026-10-29",
-      "salary": "S$8,000 to S$11,000 a month",
-      "track": "AI",
-      "level": "Senior",
-      "why": "title has \"Data Scientist\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-0b3e2cfa3d93192a14770dc4eaa9a7f5",
-      "title": "Data Scientist, Digital Transformation Project",
-      "company": "ZENITH INFOTECH (S) PTE LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-scientist-digital-transformation-project-zenith-infotech-0b3e2cfa3d93192a14770dc4eaa9a7f5",
-      "posted": "2026-10-29",
-      "salary": "S$5,000 to S$6,000 a month",
-      "track": "AI and innovation",
-      "level": "Not stated",
-      "why": "title has \"Data Scientist\" and \"Digital Transformation\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
-      "id": "mcf-01192fca8bdb12f0a0d5c271ad9703f8",
-      "title": "Data & AI Engineer",
-      "company": "AVALLIS FINANCIAL PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/information-technology/data-ai-engineer-avallis-financial-01192fca8bdb12f0a0d5c271ad9703f8",
-      "posted": "2026-10-29",
-      "salary": "S$4,300 to S$4,700 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-30T06:10:04+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
     },
     {
       "id": "mcf-ef2543fd98654cfaa4fb76f7e0e8b1ed",
@@ -15059,21 +15194,6 @@
       "last_seen": "2026-11-02T06:08:44+08:00"
     },
     {
-      "id": "mcf-ceed12c50e83465fb522afc370de2ec5",
-      "title": "Operations & AI Automation Coordinator",
-      "company": "BREAKFAST AT FLUFFY'S PTE. LTD.",
-      "location": "Singapore",
-      "source": "MyCareersFuture",
-      "url": "https://www.mycareersfuture.gov.sg/job/general-management/operations-ai-automation-coordinator-breakfast-fluffys-ceed12c50e83465fb522afc370de2ec5",
-      "posted": "2026-10-29",
-      "salary": "S$2,500 to S$3,000 a month",
-      "track": "AI",
-      "level": "Not stated",
-      "why": "title has \"AI\"",
-      "first_seen": "2026-10-29T06:09:37+08:00",
-      "last_seen": "2026-10-30T06:10:04+08:00"
-    },
-    {
       "id": "mcf-a780a0faebfed9a7f60e1901568c1dd6",
       "title": "Research Fellow (Machine Learning Systems)",
       "company": "NATIONAL UNIVERSITY OF SINGAPORE",
@@ -15146,7 +15266,7 @@
       "level": "Senior",
       "why": "title has \"AI\" and \"ML\"",
       "first_seen": "2026-10-28T06:10:24+08:00",
-      "last_seen": "2026-12-14T06:09:44+08:00"
+      "last_seen": "2026-12-15T06:09:47+08:00"
     },
     {
       "id": "mcf-4d17117f303b851676c73557f99c8fbd",
