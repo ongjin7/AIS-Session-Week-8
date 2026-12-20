@@ -3149,6 +3149,56 @@
       "kept": 1040,
       "emailed": true,
       "note": "All sources answered. No LinkedIn alert file this run."
+    },
+    {
+      "run_at": "2026-12-21T06:09:37+08:00",
+      "checked": [
+        {
+          "source": "MyCareersFuture",
+          "query": "artificial intelligence",
+          "results": 40
+        },
+        {
+          "source": "MyCareersFuture",
+          "query": "machine learning",
+          "results": 40
+        },
+        {
+          "source": "MyCareersFuture",
+          "query": "generative AI",
+          "results": 40
+        },
+        {
+          "source": "MyCareersFuture",
+          "query": "innovation",
+          "results": 40
+        },
+        {
+          "source": "Company site",
+          "query": "greenhouse:databricks",
+          "results": 25
+        },
+        {
+          "source": "Company site",
+          "query": "greenhouse:stripe",
+          "results": 55
+        },
+        {
+          "source": "Company site",
+          "query": "greenhouse:anthropic",
+          "results": 12
+        },
+        {
+          "source": "Company site",
+          "query": "lever:palantir",
+          "results": 5
+        }
+      ],
+      "found": 36,
+      "new": 2,
+      "kept": 1011,
+      "emailed": true,
+      "note": "All sources answered. No LinkedIn alert file this run."
     }
   ]
 }
